@@ -1,0 +1,213 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #161618;
+  color: white;
+  perspective: 1000px;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+  overflow: hidden;
+  user-select: none;
+}
+.timecounter {
+  position: fixed;
+  top: 28px;
+  left: 30px;
+  font-size: 20px;
+  color: #f3c623;
+  background-color: #242427;
+  padding: 12px 22px;
+  border-radius: 5px;
+  border-bottom: 3px solid #eaeaea;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+.input {
+  position: fixed;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 440px;
+  height: 48px;
+  padding: 10px 15px;
+  font-size: 21px;
+  background-color: #242427;
+  color: #f3c623;
+  border: none;
+  border-bottom: 3px solid #eaeaea;
+  border-radius: 5px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  outline: none;
+  z-index: 999;
+}
+.start {
+  position: fixed;
+  top: 100px;
+  left: calc(50% + 235px);
+  padding: 10px 24px;
+  height: 48px;
+  font-size: 19px;
+  background-color: #242427;
+  color: #e2e0d8;
+  border: 2px solid #eaeaea;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+.start:hover {
+  background-color: #36363b;
+}
+.keyboard {
+  position: fixed;
+  bottom: 50px;
+  margin: 0 0 150px 0;
+  left: 50%;
+  transform: translateX(-50%) rotateX(25deg);
+  display: grid;
+  justify-content: center;
+  transform-style: preserve-3d;
+}
+.row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform-style: preserve-3d;
+}
+.keyboard button {
+  all: unset;
+  position: relative;
+  cursor: pointer;
+  width: 50px;
+  height: 50px;
+  margin: 7px;
+  color: #f3c623;
+  text-align: center;
+  border-radius: 5px;
+  transform-style: preserve-3d;
+  transform: translateZ(14px);
+  transition: transform 0.08s ease;
+  box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.6);
+}
+.keyspace {
+  width: 340px !important;
+}
+.keyboard button:active,
+.active {
+  transform: translateZ(4px) !important;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.5) !important;
+}
+.face-top,
+.face-left,
+.face-right,
+.face-front,
+.face-back {
+  pointer-events: none;
+}
+.face-top {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background-color: rgb(92, 16, 16);
+  color: #f3c623;
+  border-radius: 5px;
+}
+.face-left {
+  position: absolute;
+  width: 14px;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: rgb(68, 11, 11);
+  transform-origin: left;
+  transform: rotateY(90deg);
+}
+.face-right {
+  position: absolute;
+  width: 14px;
+  height: 100%;
+  top: 0;
+  right: 0;
+  background-color: rgb(48, 8, 8);
+  transform-origin: right;
+  transform: rotateY(-90deg);
+}
+.face-front {
+  position: absolute;
+  width: 100%;
+  height: 14px;
+  bottom: 0;
+  left: 0;
+  background-color: #1c0505;
+  transform-origin: bottom;
+  transform: rotateX(90deg);
+  border-radius: 0 0 5px 5px;
+}
+.face-back {
+  position: absolute;
+  width: 100%;
+  height: 14px;
+  top: 0;
+  left: 0;
+  background-color: #120303;
+  transform-origin: top;
+  transform: rotateX(-90deg);
+}
+.backbody {
+  position: absolute;
+  inset: -20px;
+  background-color: rgb(41, 2, 2);
+  z-index: -1;
+  transform-style: preserve-3d;
+}
+.body-front {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 22px;
+  background-color: rgb(25, 1, 1);
+  transform-origin: bottom;
+  transform: rotateX(90deg);
+}
+.body-back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 22px;
+  background-color: rgb(19, 1, 1);
+  transform-origin: top;
+  transform: rotateX(-90deg);
+}
+.body-left {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 22px;
+  height: 100%;
+  background-color: rgb(33, 2, 2);
+  transform-origin: left;
+  transform: rotateY(90deg);
+}
+.body-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 22px;
+  height: 100%;
+  background-color: rgb(27, 1, 1);
+  transform-origin: right;
+  transform: rotateY(-90deg);
+}
+.body-bottom {
+  position: absolute;
+  inset: 0;
+  background-color: rgb(18, 0, 0);
+  transform: translateZ(-22px);
+}

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fast Writing 3D Keyboard</title>
+    <link rel="stylesheet" href="fast.css" />
+  </head>
+  <body>
+    <div class="timecounter">Time: 60s | Score: 0 | Mistakes: 0</div>
+    <input
+      type="text"
+      class="input"
+      placeholder="Click Start to play..."
+      disabled
+    />
+    <button class="start">Start</button>
+
+    <div class="keyboard">
+      <div class="backbody">
+        <div class="body-front"></div>
+        <div class="body-back"></div>
+        <div class="body-left"></div>
+        <div class="body-right"></div>
+        <div class="body-bottom"></div>
+      </div>
+      <div class="row">
+        <button data-key="Q">
+          <span class="face-top">Q</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="W">
+          <span class="face-top">W</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="E">
+          <span class="face-top">E</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="R">
+          <span class="face-top">R</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="T">
+          <span class="face-top">T</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="Y">
+          <span class="face-top">Y</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="U">
+          <span class="face-top">U</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="I">
+          <span class="face-top">I</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="O">
+          <span class="face-top">O</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="P">
+          <span class="face-top">P</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+      </div>
+      <div class="row">
+        <button data-key="A">
+          <span class="face-top">A</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="S">
+          <span class="face-top">S</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="D">
+          <span class="face-top">D</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="F">
+          <span class="face-top">F</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="G">
+          <span class="face-top">G</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="H">
+          <span class="face-top">H</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="J">
+          <span class="face-top">J</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="K">
+          <span class="face-top">K</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="L">
+          <span class="face-top">L</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+      </div>
+      <div class="row">
+        <button data-key="Z">
+          <span class="face-top">Z</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="X">
+          <span class="face-top">X</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="C">
+          <span class="face-top">C</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="V">
+          <span class="face-top">V</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="B">
+          <span class="face-top">B</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="N">
+          <span class="face-top">N</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+        <button data-key="M">
+          <span class="face-top">M</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+      </div>
+      <div class="row">
+        <button class="keyspace" data-key=" ">
+          <span class="face-top">SPACE</span><span class="face-left"></span
+          ><span class="face-right"></span><span class="face-front"></span
+          ><span class="face-back"></span>
+        </button>
+      </div>
+    </div>
+
+    <script src="fast.js"></script>
+  </body>
+</html>
