@@ -40,6 +40,7 @@ This was my first time building 3D objects with CSS, and it was super fun to fig
 ## How I Used AI
 
 I only used AI to understand what new CSS 3D properties do since this was my first 3D project. I wrote all the code myself and didn't copy-paste anything I didn't understand.
+And also for giving me may words to put it in  `let words ` 
 
 ## Author
 
