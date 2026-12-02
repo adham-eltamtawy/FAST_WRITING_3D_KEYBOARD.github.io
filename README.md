@@ -29,7 +29,7 @@ Play the game in your browser: **[Fast Writing 3D Keyboard](https://github.io)**
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone [https://github.com](https://github.com/adham-eltamtawy/FAST_WRITING_3D_KEYBOARD.github.io.git)
    ```
 2. Open the `index.html` file in your browser.
 
