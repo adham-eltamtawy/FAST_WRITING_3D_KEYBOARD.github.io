@@ -4,7 +4,7 @@ A 3D typing speed game inspired by [Monkeytype](https://monkeytype.com). Test ho
 
 ## Live Demo
 
-Play the game in your browser: **[Fast Writing 3D Keyboard](https://github.io)**
+Play the game in your browser: **[Fast Writing 3D Keyboard(https://adham-eltamtawy.github.io/FAST_WRITING_3D_KEYBOARD.github.io/)**
 
 ## Features
 
