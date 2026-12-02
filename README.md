@@ -1,45 +1,45 @@
 # Fast Writing 3D Keyboard
 
-A fun 3D typing game inspired by [Monkeytype](https://monkeytype.com "Monkeytype"). Test how fast you can type while using a 3D mechanical keyboard built with pure CSS!
+A 3D typing speed game inspired by [Monkeytype](https://monkeytype.com). Test how fast you can type while watching a 3D mechanical keyboard built completely with pure CSS!
+
+## Live Demo
+
+Play the game in your browser: **[Fast Writing 3D Keyboard](https://github.io)**
 
 ## Features
 
-- **3D Keyboard with CSS:** The keyboard and every button are made with 5 3D sides (`top`, `left`, `right`, `front`, `back`) using `transform-style: preserve-3d`.
-- **360° Rotation:** Click and drag the background with your mouse to rotate the keyboard and see it from any angle.
-- **Real Key Animation:** Pressing keys on your real keyboard (or clicking them on screen) pushes the 3D buttons down (`translateZ`) just like a real keyboard.
-- **Typing Challenge:** Gives you random words to type with a 60-second timer. Turns green when you get a word right, and red when you make a mistake.
+- **Pure CSS 3D Keyboard:** Every single key is built with 5 3D faces (`top`, `left`, `right`, `front`, `back`) using `transform-style: preserve-3d`.
+- **360° Rotation:** Click and drag anywhere on the background to rotate the keyboard and inspect it from any angle.
+- **Interactive Key Presses:** Typing on your physical keyboard (or clicking the keys on screen) pushes the 3D buttons down with `translateZ`, just like a real mechanical switch.
+- **60-Second Typing Challenge:** Generates random words to type against a 60-second timer. Words flash green when typed right and red when you make a mistake.
 
-## Languages Used
+## Built With
 
-- **HTML5:** For the keyboard buttons, timer, and typing box.
-- **CSS3:** For the 3D shapes and angles (`rotateX`, `rotateY`, `translateZ`, `transform-origin`, and `z-index`).
-- **JavaScript:** For the game timer, random words, score, and mouse rotation.
-
-## How to Run Locally
-
-1. Download or clone this project:
-   ```bash
-   git clone https://github.com
-   ```
-2. Open the project folder:
-   ```bash
-   cd FAST_WRITING_3D_KEYBOARD.github.io
-   ```
-3. Open `index.html` in your browser to play.
+- **HTML5:** Structure for the keyboard keys, timer, and word display.
+- **CSS3:** All the 3D geometry and animations using `rotateX`, `rotateY`, `translateZ`, `transform-origin`, and `z-index`.
+- **JavaScript:** Game logic, 60-second countdown, random word generator, score tracking, and mouse-drag rotation.
 
 ## How to Play
 
-1. Click the **Start** button to start the 60-second timer and get your first word.
+1. Hit the **Start** button to begin the 60-second timer and get your first word.
 2. Type the words using your **real keyboard** or by **clicking the 3D keys** on the screen.
-3. **Click and drag the background** anytime to rotate the keyboard.
+3. **Click and drag the background** anytime to spin the keyboard around.
+
+## Run Locally
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com
+   ```
+2. Open the `index.html` file in your browser.
 
 ## What I Learned
 
-This was my first time making a 3D object with CSS, and it was super cool! I learned how to build 3D shapes using `rotateY(90deg)`, `transform-origin`, `translateZ`, `inset`, and `z-index`.
+This was my first time building 3D objects with CSS, and it was super fun to figure out. I learned how to construct 3D shapes from flat elements using `rotateY(90deg)`, `transform-origin`, `translateZ`, `inset`, and `z-index`.
 
 ## How I Used AI
 
-I only used AI to learn what these new CSS 3D commands do since this was my first 3D project. I wrote the code myself and didn't paste anything I didn't understand.
+I only used AI to understand what new CSS 3D properties do since this was my first 3D project. I wrote all the code myself and didn't copy-paste anything I didn't understand.
 
 ## Author
 
