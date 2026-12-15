@@ -33,3 +33,4 @@ and how to make the click feel by js (The Functions like  `onmousedown , onmouse
 
 ## new changes 
 I changed some colours in the code and some values in css and js after reshipping
+The total hours of work is 6h 48m as there are around 30 mins I worked in it after the first shipping
