@@ -1,12 +1,12 @@
-## 3D Keyboard
+## 3d Keyboard
 
 A simple typing game like Monkeytype, made by HTML, CSS, and JS.
 
-## Live Demo
+## demo
 
 Open the game in your web browser: [3D Keyboard Demo](https://adham-eltamtawy.github.io/FAST_WRITING_3D_KEYBOARD.github.io/)
 
-## Features
+## features
 
 3D keys: Each button uses 5 sides joined in 3D space.
 Full turn: Hold and move the mouse on the screen to turn it.
@@ -20,7 +20,7 @@ Moving buttons: Real typing or clicks push each key down.
  CSS3: Draws the 3D boxes and key motion.
  JavaScript (vanilla): Runs the clock, words, points, and turning.
  
-## How to Play
+## how to Play
 
 1. Press Start to run the 60s clock.
 2. Type the shown words or tap the keybaord buttons on screen.
