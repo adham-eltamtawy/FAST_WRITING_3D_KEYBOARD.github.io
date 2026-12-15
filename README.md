@@ -13,6 +13,7 @@ Full turn: Hold and move the mouse on the screen to turn it.
 Moving buttons: Real typing or clicks push each key down.
 60s round: Type new words for 60 seconds, with green for right letters and red for wrong ones.
 
+
 ## Built by
 
  HTML5: Sets up the page, clock, and word spot.
