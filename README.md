@@ -4,7 +4,7 @@ A simple typing game like Monkeytype, made by HTML, CSS, and JS.
 
 ## Live Demo
 
-Open the game in your web browser: 3D Keyboard Demo
+Open the game in your web browser: [3D Keyboard Demo](https://adham-eltamtawy.github.io/FAST_WRITING_3D_KEYBOARD.github.io/)
 
 ## Features
 
